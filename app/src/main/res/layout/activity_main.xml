@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F8FA"
+    tools:context=".MainActivity">
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:background="@drawable/main_background"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="32dp"
+        app:srcCompat="@drawable/profile"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="50dp"
+        android:text="Xin chào"
+        android:textColor="#ffffff"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:text="Hữu Trung"
+        android:textColor="#ffffff"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView6" />
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/white_button_background_main"
+        android:elevation="4dp"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view">
+
+        <LinearLayout style="@style/TopMenuButton">
+            <ImageView style="@style/TopMenuButton.Image" android:src="@drawable/video_call" />
+            <TextView style="@style/TopMenuButton.Text" android:text="Video Call" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/TopMenuButton">
+            <ImageView style="@style/TopMenuButton.Image" android:src="@drawable/notification" />
+            <TextView style="@style/TopMenuButton.Text" android:text="Notification" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/TopMenuButton">
+            <ImageView style="@style/TopMenuButton.Image" android:src="@drawable/voice_call" />
+            <TextView style="@style/TopMenuButton.Text" android:text="Voice Call" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/searchView"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/search_bar_background"
+        android:drawablePadding="16dp"
+        android:elevation="4dp"
+        android:hint="Tìm kiếm..."
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout2" />
+
+
+    <ImageView
+        android:id="@+id/search_icon"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/search"
+        android:elevation="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/searchView"
+        app:layout_constraintEnd_toEndOf="@+id/searchView"
+        app:layout_constraintTop_toTopOf="@+id/searchView" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="0dp"
+        android:layout_height="130dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/upgrade_banner_background"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchView">
+
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:text="To Get Unlimited\nUpgrade Your Account"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="100dp"
+            android:layout_marginEnd="-20dp"
+            android:layout_marginBottom="-10dp"
+            app:srcCompat="@drawable/image_banner"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <GridLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:columnCount="4"
+        android:rowCount="2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout">
+
+        <!-- Grid Items -->
+        <LinearLayout style="@style/MainGridButton">
+            <ImageView style="@style/MainGridButton.Image" android:background="@drawable/icon_circle_background" android:src="@drawable/ic_1" />
+            <TextView style="@style/MainGridButton.Text" android:text="Inbox" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/MainGridButton">
+
+            <ImageView
+                style="@style/MainGridButton.Image"
+                android:layout_height="36dp"
+                android:background="@drawable/icon_circle_background"
+                android:src="@drawable/ic_2" />
+            <TextView style="@style/MainGridButton.Text" android:text="Map" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/MainGridButton">
+            <ImageView style="@style/MainGridButton.Image" android:background="@drawable/icon_circle_background" android:src="@drawable/ic_3" />
+            <TextView style="@style/MainGridButton.Text" android:text="Chat" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/MainGridButton">
+            <ImageView style="@style/MainGridButton.Image" android:background="@drawable/icon_circle_background" android:src="@drawable/ic_4" />
+            <TextView style="@style/MainGridButton.Text" android:text="Report" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/MainGridButton">
+            <ImageView style="@style/MainGridButton.Image" android:background="@drawable/icon_circle_background" android:src="@drawable/ic_5" />
+            <TextView style="@style/MainGridButton.Text" android:text="Calendar" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/MainGridButton">
+            <ImageView style="@style/MainGridButton.Image" android:background="@drawable/icon_circle_background" android:src="@drawable/ic_6" />
+            <TextView style="@style/MainGridButton.Text" android:text="Tips" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/MainGridButton">
+            <ImageView style="@style/MainGridButton.Image" android:background="@drawable/icon_circle_background" android:src="@drawable/ic_7" />
+            <TextView style="@style/MainGridButton.Text" android:text="Settings" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/MainGridButton">
+            <ImageView style="@style/MainGridButton.Image" android:background="@drawable/icon_circle_background" android:src="@drawable/ic_8" />
+            <TextView style="@style/MainGridButton.Text" android:text="Other" />
+        </LinearLayout>
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
